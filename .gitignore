@@ -74,3 +74,10 @@ node_modules/
 .bfg-report/
 *.bfg-report/
 bfg-*.jar
+
+# Firebase Admin SDK Key
+backend/firebase/serviceAccountKey.json
+
+# python virtual envs
+venv/
+.venv/
